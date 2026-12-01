@@ -121,7 +121,7 @@ body {
   cursor: pointer; 
   font-size: 12px; 
 }
-.filters button.filter-active {/*filtre actif:selector a9wa*/ 
+.filters button.filter-active {/*filtre actif:selector est le plus fort*/ 
   background: #c0392b; 
   color: white; 
 }
@@ -129,7 +129,7 @@ body {
 /* MENU - GRID 3 + 3 */
 .menu {
   display: grid;
-  grid-template-columns: repeat(3, 1fr); /* 3 colonnes = 3 lfou9 + 3 louta */
+  grid-template-columns: repeat(3, 1fr); /* 3 colonnes = 3 en haut + 3 en bas */
   gap: 20px;
   padding: 20px;
 }
@@ -293,7 +293,7 @@ body {
   font-weight: bold; 
   cursor: pointer; 
 }
-p.cta-small {/*Bouton sghir:.cta.cta-small a9wa men.cta wa7dou*/
+p.cta-small {/*le petit Bouton:.cta.cta-small plus fort que .cta seul*/
   margin-top: 5px; 
   font-size: 10px; 
 }
@@ -334,14 +334,14 @@ p.cta-small {/*Bouton sghir:.cta.cta-small a9wa men.cta wa7dou*/
 
 @media (max-width: 900px) {
   .menu {
-    grid-template-columns: repeat(2, 1fr);/*repeat(2, 1fr)=a3mel 2 colonnes 9ad ba3dhou*/
+    grid-template-columns: repeat(2, 1fr);/*repeat(2, 1fr)=faire 2 colonnes égaux*/
   }
   .footer {
     grid-template-columns: repeat(2, 1fr);
   }
   .header {
     grid-template-columns: 1fr;
-    text-align: center;/* Kol chay fel wost */
+    text-align: center;/* tout au centre */
     justify-items: center;
   }
 }
@@ -356,7 +356,7 @@ p.cta-small {/*Bouton sghir:.cta.cta-small a9wa men.cta wa7dou*/
     grid-template-columns: 1fr;
   }
   .savoir {
-    grid-template-columns: 1fr;/* seule colonne*/
+    grid-template-columns: 1fr;/* une seule colonne*/
     text-align: center;
   }
   .bottom-bar {

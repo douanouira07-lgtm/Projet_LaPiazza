@@ -286,7 +286,7 @@ body {
   cursor: pointer; 
   margin: 0 5px; 
 }
-p.cta-small {/*Bouton sghir:.cta.cta-small a9wa men.cta wa7dou*/ 
+p.cta-small {/*le petit bouton:.cta.cta-small plus fort que .cta seul*/ 
   margin-top: 15px; 
   font-size: 10px;
 }
@@ -324,9 +324,9 @@ border-top: 1px solid #555;
 font-size: 10px; 
 overflow: hidden; 
 }
-.bottom-bar span:first-child {/*l premier span à gauche*/ 
+.bottom-bar span:first-child {/*le premier span à gauche*/ 
   float: left; 
 }
-.bottom-bar span:last-child {/*derier span à droite*/ 
+.bottom-bar span:last-child {/*le derier span à droite*/ 
   float: right; 
 }

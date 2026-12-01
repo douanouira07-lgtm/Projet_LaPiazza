@@ -47,7 +47,7 @@ body {
   font-size: 11px; 
   font-weight: bold; 
 }
-.nav a.nav-active {/* bouton actif:.nav a.nav-active a9wa men .nav a*/
+.nav a.nav-active {/* le bouton actif:.nav a.nav-active plus fort que .nav a seul*/
   background: #c0392b; 
   color: white; 
   padding: 7px 12px; 
@@ -75,7 +75,7 @@ body {
   padding: 35px 20px 10px; 
 }
 .badge { 
-  display: inline-flex;/*bech l badge yo93od s8ir fi blasetha w mrigel*/
+  display: inline-flex;/*pour que le badge reste petit, à sa place et bien*/
   width: fit-content;
   align-items: center;
   justify-content: center; 
@@ -117,7 +117,7 @@ body {
   cursor: pointer; 
   font-size: 12px; 
 }
-.filters button.filter-active {/*filtre actif:selector a9wa*/ 
+.filters button.filter-active {/*filtre actif:selector plus fort*/ 
   background: #c0392b; 
   color: white; 
 }
@@ -290,7 +290,7 @@ body {
   font-weight: bold; 
   cursor: pointer; 
 }
-p.cta-small {/*Bouton sghir:.cta.cta-small a9wa men.cta wa7dou*/
+p.cta-small {/*le petit bouton:.cta.cta-small plus fort que .cta seul*/
   margin-top: 5px; 
   font-size: 10px; 
 }
@@ -329,17 +329,17 @@ p.cta-small {/*Bouton sghir:.cta.cta-small a9wa men.cta wa7dou*/
 
 /* ===== RESPONSIVE - FLEXBOX ===== */
 
-@media (max-width: 900px) {/*Ki l ecran ywali a9al men 900px (tablette)*/
-  .card {/*Kenou 3 fi ligne, tawa waliw 2 bark (50%)*/
+@media (max-width: 900px) {/*ecran devient plus petit que 900px (tablette)*/
+  .card {/* 3 par ligne, devient 2 par ligne (50%)*/
     flex: 0 0 calc(50% - 10px);
   }
-  .footer {/*5alli l colonnes yhabto louta ki ma3adech blasa*/
+  .footer {/*les colonnes descendent quand il n'y a pas de place*/
     flex-wrap: wrap;
   }
-  .footer-col {/*L footer ken 4 colonnes, tawa waliw 2*/
+  .footer-col {/*le footer de 4 colonnes, devient 2 colonnes*/
     flex: 0 0 calc(50% - 10px);
   }
-  .header {/*L header ken fi ligne wa7da, tawa ywali fou9 ba3dhou*/
+  .header {/*Le header qui était sur une seule ligne, devient en colonne*/
     flex-direction: column;
     gap: 15px;
   }
@@ -352,15 +352,15 @@ p.cta-small {/*Bouton sghir:.cta.cta-small a9wa men.cta wa7dou*/
   .footer-col {
     flex: 0 0 100%;
   }
-  .savoir {/* L partie savoir, 5alliha fou9 ba3dhou */
-    flex-direction: column;/*tout ca dans le milieu*/
+  .savoir {/* La partie savoir-faire,on le met en colonne */
+    flex-direction: column;/*tout au centre*/
     text-align: center;
   }
-  .bottom-bar {/*L barre loutaniya, 5alliha fou9 ba3dhou zeda*/
+  .bottom-bar {/*La barre du bas, on le met en colonne*/
     flex-direction: column;
     text-align: center;
   }
-  .hero-title {/*L titre l kbir, saghrou bech ma yo5rojch mel ecran*/
+  .hero-title {/*Le grand titre, on le réduit pour ne pas sortir de l'ecran */
     font-size: 26px;
   }
 }

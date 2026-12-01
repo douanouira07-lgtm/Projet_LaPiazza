@@ -1,24 +1,19 @@
-
-// ===== JS 3la 9ad HTML mte3ek - menu.html =====
-
-// --- 1. L FILTRE ---
-// L boutons mte3ek : .filters button
+// --- 1. FILTRE ---
+// boutton déja cliquer : .filters button
 let boutonsFiltre = document.querySelectorAll(".filters button"); 
 let toutesPizzas = document.querySelectorAll(".card");
 
-// N9asmou l pizzas : 1-2-3 artisanales, 4-5-6 speciales
-// Margherita, Regina, Quattro = artisanales
-// Diavola, Tartufo, Burrata = speciales
+
 let categories = ["artisanales", "artisanales", "artisanales", "speciales", "speciales", "speciales"];
 
 boutonsFiltre.forEach(function(bouton, indexBouton) {
   bouton.addEventListener("click", function() {
 
-    // Na7iw l loun l a7mer mel kol 
+     
     boutonsFiltre.forEach(function(b) {
       b.classList.remove("filter-active");
     });
-    // N7otouh ken 3al bouton eli tenzelna 3lih
+    // on ajout la class active uniquement sur le bouton cliqué 
     bouton.classList.add("filter-active");
 
     // 0 = Artisanales, 1 = Spéciales, 2 = Desserts
@@ -72,8 +67,8 @@ boutonsPlus.forEach(function(bouton) {
   });
 });
 
-// --- 3. BOUTON RÉSERVER UNE TABLE - L louta ---
-// L bouton l louta : .cta .btn
+// --- 3. BOUTON RÉSERVER UNE TABLE  ---bas
+// bouton : .cta .btn
 let boutonReserver = document.querySelector(".cta .btn");
 
 if (boutonReserver) {
@@ -89,7 +84,7 @@ if (boutonReserver) {
   });
 }
 
-// --- 4. BOUTON RÉSERVER L FOUG - F L HEADER ---
+// --- 4. BOUTON RÉSERVER haut- dans le HEADER ---
 let boutonHeader = document.querySelector(".header .btn");
 if (boutonHeader) {
   boutonHeader.addEventListener("click", function() {

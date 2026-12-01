@@ -37,6 +37,8 @@ a {
   max-width: 1280px;
   margin: 0 auto;
 }
+-------------------------------------HEADER-------------------------------------------------------------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 .site-header {
   height: 80px;
   position: fixed;
@@ -494,8 +496,18 @@ a {
   height: 12px;
   background: #2e6b34;
 }
-<!--Sélectionne un élément selon sa position parmi ses frères. -->
-.italy-flag i:nth-child(2) {
+<!--Sélectionne
+  un
+  élément
+  selon
+  sa
+  position
+  parmi
+  ses
+  frères.
+  --
+  > .italy-flag
+  i:nth-child(2) {
   background: white;
 }
 .italy-flag i:nth-child(3) {
@@ -516,7 +528,7 @@ a {
   color: white;
 }
 .open-status {
-  color: #b0f3ad !important;
+  color: #b0f3ad !important ;
   font-size: 8px !important;
   font-weight: 700;
   letter-spacing: 0.5px;

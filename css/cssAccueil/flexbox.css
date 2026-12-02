@@ -722,13 +722,7 @@ a {
   .brand-text strong {
     font-size: 18px;
   }
-  .menu-toggle {
-    display: block;
-    border: 0;
-    background: transparent;
-    color: var(--brown);
-    font-size: 22px;
-  }
+  
   .main-nav {
     display: none;
     position: absolute;
@@ -748,9 +742,33 @@ a {
     display: block;
     margin: 4px 0;
   }
-  .header-actions {
+  
+.header-inner {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.brand {
+    margin-right: auto;
+}
+
+.menu-toggle {
+    display: block;
+    order: 2;
+    border: 0;
+    background: transparent;
+    color: var(--brown);
+    font-size: 22px;
+}
+
+.header-actions {
+    order: 3;
+    display: flex;
+    align-items: center;
     gap: 7px;
-  }
+}
+
   .phone-link,
   .user-icon {
     display: none;

@@ -683,14 +683,7 @@ a {
   .header-inner {
     height: 68px;
   }
-  .header-inner {
-    grid-template-columns: 1fr auto auto;
-    gap: 10px;
-  }
-  .brand {
-    grid-template-columns: auto auto;
-    justify-content: start;
-  }
+
   .brand-mark {
     display: block;
     width: 32px;
@@ -705,13 +698,7 @@ a {
   .brand-text strong {
     font-size: 18px;
   }
-  .menu-toggle {
-    display: block;
-    border: 0;
-    background: transparent;
-    color: var(--brown);
-    font-size: 22px;
-  }
+
   .main-nav {
     display: none;
     position: absolute;
@@ -731,9 +718,37 @@ a {
     display: block;
     margin: 4px 0;
   }
+
+  .header-inner {
+    display: grid;
+    grid-template-columns: 1fr auto auto;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .brand {
+    grid-column: 1;
+    grid-template-columns: auto auto;
+    justify-content: start;
+  }
+
+  .menu-toggle {
+    grid-column: 2;
+    display: block;
+    border: 0;
+    background: transparent;
+    color: var(--brown);
+    font-size: 22px;
+  }
+
   .header-actions {
+    grid-column: 3;
+    display: grid;
+    grid-auto-flow: column;
+    align-items: center;
     gap: 7px;
   }
+
   .phone-link,
   .user-icon {
     display: none;

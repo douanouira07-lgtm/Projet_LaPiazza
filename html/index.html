@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>La Piazza - Trattoria &amp; Pizzeria Napoletana</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Préconnexion aux serveurs Google Fonts pour accélérer le chargement des polices. -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!--Importation de deux polices Google Fonts pour les titres et les textes du site(Playfair Display/Plus Jakarta Sans)-->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+      rel="stylesheet"
+    />
+    <!--Importation des icônes Material Symbols depuis Google Fonts(Search 🔍/Home 🏠/Menu ☰/Favorite ❤️)-->
+
+    <!-- Choisir une seule feuille CSS : style.css, flexbox.css ou grid.css -->
+
+    <!--<link
+      id="page-style"
+      rel="stylesheet"
+
+      href="../css/cssAccueil/flexbox.css"
+    />-->
+
+    <link id="page-style" rel="stylesheet" href="../css/cssAccueil/style.css" />
+    <!-- <link id="page-style" rel="stylesheet" href="../css/cssAccueil/grid.css" /> -->
+    <script src="../js/script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header" id="accueil">
+      <div class="header-inner container">
+        <a class="brand" href="#" alt="La Piazza, accueil"
+          ><span class="brand-mark">LP</span>
+          <span class="brand-text">
+            <strong>La Piazza</strong>
+            <small>Pizzeria &amp; Ristorante</small>
+          </span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Ouvrir le menu"
+          aria-expanded="false"
+        >
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+        <!-- aria-label : donne une description du bouton
+             aux lecteurs d'écran pour aider les personnes
+             ayant des difficultés visuelles. -->
+
+        <nav class="main-nav" id="main-nav">
+          <a class="nav-link active" href="#">ACCUEIL</a
+          ><!-- hethi ma3ntha 3andha deux classes .nav-link w .active-->
+          <a class="nav-link" href="#">NOTRE MENU</a>
+          <a class="nav-link" href="#">RÉSERVATION</a>
+          <a class="nav-link" href="#">CONTACT</a>
+        </nav>
+
+        <div class="header-actions">
+          <a class="phone-link" href="tel:+21671890123"
+            ><span class="material-symbols-outlined">call</span>+216 71 890
+            123</a
+          >
+          <a class="button button-primary reserve-small" href=""
+            ><span class="material-symbols-outlined">table_restaurant</span
+            >Réserver</a
+          >
+          <span class="user-icon material-symbols-outlined">person</span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero-section">
+        <div class="container hero-layout">
+          <div class="hero-copy">
+            <div class="eyebrow">
+              <span class="material-symbols-outlined">eco</span>Pizzeria
+              Tradizionale &amp; Ristorante
+            </div>
+            <h1>Bienvenue chez <em>La Piazza</em></h1>
+            <p class="hero-description">
+              Découvrez l'authenticité de la véritable pizza napolitaine cuite
+              au feu de bois avec des ingrédients d'exception importés
+              directement d'Italie et du terroir méditerranéen.
+            </p>
+            <div class="hero-buttons">
+              <a class="button button-primary" href="#specialites"
+                >Découvrir notre menu
+                <span class="material-symbols-outlined"
+                  >restaurant_menu</span
+                ></a
+              >
+              <a class="button button-soft" href="../html/reservation.html"
+                ><span class="material-symbols-outlined">event_seat</span
+                >Réserver une table</a
+              >
+            </div>
+            <div class="highlights">
+              <span
+                ><i class="material-symbols-outlined">verified</i>Farine Caputo
+                Tipo 00</span
+              >
+              <b>•</b>
+              <span
+                ><i class="material-symbols-outlined red-icon"
+                  >local_fire_department</i
+                >Four à bois traditionnel</span
+              >
+              <b>•</b>
+              <span
+                ><i class="material-symbols-outlined">workspace_premium</i
+                >Mozzarella di Bufala DOP</span
+              >
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-image-frame">
+              <img
+                src="../images/Margherita.jpg"
+                alt="Pizza napolitaine cuite au feu de bois"
+              />
+              <div class="image-caption">
+                <span class="caption-icon material-symbols-outlined"
+                  >local_fire_department</span
+                >
+                <span
+                  ><strong>100% Cuisson au Feu de Bois</strong
+                  ><small>Four napolitain • 485°C</small></span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="specialties-section" id="specialites">
+        <div class="container">
+          <div class="section-heading">
+            <span class="section-kicker">Goût &amp; Tradition</span>
+            <h2>Nos Spécialités Italiennes</h2>
+            <p>
+              Une sélection de nos créations phares préparées avec passion par
+              nos maîtres pizzaiolos selon les règles séculaires de Naples.
+            </p>
+          </div>
+
+          <div class="pizza-list">
+            <article class="pizza-card">
+              <div class="pizza-photo">
+                <img
+                  src="../images/Margherita.jpg"
+                  alt="Pizza Margherita di Bufala"
+                /><span class="pizza-tag green-tag">Classique DOP</span>
+              </div>
+              <div class="pizza-info">
+                <div class="pizza-title-line">
+                  <h3>Margherita di Bufala DOP</h3>
+                  <strong>24 DT</strong>
+                </div>
+                <p>
+                  Sauce tomate San Marzano, mozzarella di bufala Campana,
+                  basilic frais, huile d'olive extra vierge.
+                </p>
+              </div>
+              <div class="pizza-bottom">
+                <span class="food-label">♧ Végétarien</span
+                ><a href="../html/reservation.html">Commander <span>→</span></a>
+              </div>
+            </article>
+
+            <article class="pizza-card">
+              <div class="pizza-photo">
+                <img
+                  src="../images/Tartufata.jpg"
+                  alt="Pizza Tartufata Rustica"
+                /><span class="pizza-tag peach-tag">Signature du Chef</span>
+              </div>
+              <div class="pizza-info">
+                <div class="pizza-title-line">
+                  <h3>Tartufata Rustica</h3>
+                  <strong>32 DT</strong>
+                </div>
+                <p>
+                  Crème de truffe noire, fio di latte, champignons sautés,
+                  copeaux de parmesan 24 mois.
+                </p>
+              </div>
+              <div class="pizza-bottom">
+                <span class="food-label truffle-label">✧ Truffe Noire</span
+                ><a href="#reservation">Commander <span>→</span></a>
+              </div>
+            </article>
+
+            <article class="pizza-card">
+              <div class="pizza-photo">
+                <img
+                  src="../images/Diavola.jpg"
+                  alt="Pizza Diavola Piccante"
+                /><span class="pizza-tag red-tag">Piccante</span>
+              </div>
+              <div class="pizza-info">
+                <div class="pizza-title-line">
+                  <h3>Diavola Piccante</h3>
+                  <strong>26 DT</strong>
+                </div>
+                <p>
+                  Sauce tomate San Marzano, spianata calabrese piquante, fior di
+                  latte, piments doux.
+                </p>
+              </div>
+              <div class="pizza-bottom">
+                <span class="food-label spicy-label">♨ Calabre</span
+                ><a href="../">Commander <span>→</span></a>
+              </div>
+            </article>
+          </div>
+
+          <div class="menu-cta">
+            <a class="button button-soft" href="#specialites"
+              >Consulter l'intégralité de notre carte
+              <span class="material-symbols-outlined">menu_book</span></a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="quote-section" id="reservation">
+        <div class="container quote-panel">
+          <div class="quote-copy">
+            <div class="quote-label">
+              <span class="material-symbols-outlined">format_quote</span>Parole
+              du Chef
+            </div>
+            <blockquote>
+              « La semplicità è la massima raffinatezza. »
+            </blockquote>
+            <p class="translation">
+              (La simplicité est la sophistication suprême)
+            </p>
+            <p class="quote-description">
+              Chez La Piazza, chaque pizza raconte l'histoire de notre terre
+              napolitaine. Une fermentation patiente de 72 heures, une braise
+              vive de chêne et la passion de partager notre table avec vous.
+            </p>
+          </div>
+          <div class="quote-action">
+            <a class="button button-primary" href="tel:+21671890123"
+              ><span class="material-symbols-outlined">table_restaurant</span
+              >Réserver votre table</a
+            ><small>Confirmation immédiate • Déjeuner &amp; Dîner</small>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div class="container">
+        <div class="footer-columns">
+          <div class="footer-about">
+            <h3>
+              La Piazza<span class="italy-flag">
+                <i></i>
+                <i></i>
+                <i></i>
+              </span>
+            </h3>
+            <p>
+              L'artisanat de la véritable pizza napolitaine cuite au feu de
+              bois. Une cuisine d'émotion, des ingrédients d'origine certifiée
+              et la chaleur de l'hospitalité italienne.
+            </p>
+            <div class="social-links">
+              <a href="#" aria-label="Facebook">f</a
+              ><a href="#" aria-label="Instagram">◎</a
+              ><a href="#" aria-label="Avis">★</a>
+            </div>
+          </div>
+          <div>
+            <h3>Liens Rapides</h3>
+            <ul>
+              <li><a href="#accueil">› &nbsp;Accueil</a></li>
+              <li><a href="#specialites">› &nbsp;Notre Menu</a></li>
+              <li><a href="#reservation">› &nbsp;Réservation</a></li>
+              <li><a href="#contact">› &nbsp;Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Horaires d'Ouverture</h3>
+            <ul class="hours-list">
+              <li>
+                <strong>◷ &nbsp;Lundi - Dimanche</strong><br />Déjeuner : 12h00
+                - 15h00<br />Dîner : 19h00 - 23h30
+              </li>
+              <li class="open-status">♨ &nbsp;FOUR À BOIS ALLUMÉ NON-STOP</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Contact &amp; Adresse</h3>
+            <ul class="contact-list">
+              <li>⌖ &nbsp;Avenue Habib Bourguiba, Tunis 1000, Tunisie</li>
+              <li>♧ &nbsp;<a href="tel:+21671890123">+216 71 890 123</a></li>
+              <li>
+                ✉ &nbsp;<a href="mailto:contact@lapiazza.tn"
+                  >contact@lapiazza.tn</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            © 2025 La Piazza. Tous droits réservés. Pizzeria &amp; Ristorante
+            Italiano.
+          </p>
+          <p>CUCINA NAPOLETANA AUTENTICA • FORNO A LEGNA</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

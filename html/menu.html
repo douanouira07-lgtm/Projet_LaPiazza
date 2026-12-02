@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>La Piazza - Notre Menu</title>
+  <!--link rel="stylesheet" href="../css/cssMenu/style.css"--><!-- ../ pour sortir du doss html car menuhtml est dedans et css est dehors-->
+  <!--link rel="stylesheet" href="../css/cssMenu/flexbox.css"-->
+  <link rel="stylesheet" href="../css/cssMenu/grid.css">
+</head>
+
+<body>
+
+  <!-- la cadre de la page  -->
+  <div class="container">
+
+    <!-- HEADER -->
+    <header class="header">
+      <div class="logo">
+        <p class="logo-title">📍 LA PIAZZA</p>
+        <p class="logo-subtitle">La Piazza<br>PIZZERIA & RISTORANTE</p>
+      </div>
+
+      <nav class="nav">
+        <a href="#">ACCUEIL</a>
+        <a href="#" class="nav-active">NOTRE MENU</a>
+        <a href="#">RÉSERVATION</a>
+        <a href="#">CONTACT</a>
+      </nav>
+
+      <div class="header-right">
+        <span class="phone">📞 +216 71 890 123</span>
+        <button class="btn">Réserver</button>
+        <span class="icon-user">👤</span>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <main class="hero">
+      <span class="badge">LA NOSTRA CARTA</span>
+      <h1 class="hero-title">Notre Menu</h1>
+      <p class="hero-text">Chaque pizza est pétrie à la main avec une fermentation lente de 48 heures,<br>cuite à 450°C dans notre four à bois en pierre volcanique.</p>
+
+      <div class="infos">
+        <span>🌾 Farine Tipo 00 100% Italienne</span>
+        <span>🔥 Cuisson 90 sec au Forno a Legna</span>
+        <span>🥬 Ingrédients AOP & Bio Certifiés</span>
+      </div>
+
+      <!-- FILTRES -->
+      <div class="filters">
+        <button class="filter-active">Pizzas Artisanales</button>
+        <button>Pizzas Spéciales</button>
+        <button>Desserts & Boissons</button>
+      </div>
+    </main>
+
+    <!-- MENU : 6 CARTES -->
+    <section class="menu">
+
+      <!-- 1 -->
+      <article class="card">
+        <div class="card-image">
+          <img src="../images/photo-1574071318508-1cdbab80d002.jpg" alt="Margherita">
+          <span class="tag">CLASSIQUE INCONTOURNABLE</span>
+          <span class="card-info">32 cm • 480 kcal/part</span>
+        </div>
+        <div class="card-content">
+          <div class="card-top">
+            <h3>Margherita Classica</h3>
+            <span class="price">22 DT</span>
+          </div>
+          <p>Sauce tomate San Marzano BIO, mozzarella fior di latte, basilic frais de notre jardin, huile d'olive extra vierge.</p>
+          <div class="card-bottom">
+            <span>🌿 Végétarien • AOP</span>
+            <button class="btn-plus">+</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2 -->
+      <article class="card">
+        <div class="card-image">
+          <img src="../images/photo-1565299624946-b28f40a0ae38.jpg" alt="Regina">
+          <span class="card-info">32 cm • 530 kcal/part</span>
+        </div>
+        <div class="card-content">
+          <div class="card-top">
+            <h3>Regina Tradizionale</h3>
+            <span class="price">25 DT</span>
+          </div>
+          <p>Sauce tomate San Marzano, mozzarella fior di latte, jambon cuit supérieur à l'italienne, champignons de Paris frais.</p>
+          <div class="card-bottom">
+            <span>🍖 Prosciutto Cotto Qualità</span>
+            <button class="btn-plus">+</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3 -->
+      <article class="card">
+        <div class="card-image">
+          <img src="../images/photo-1513104890138-7c749659a591.jpg" alt="Quattro">
+          <span class="card-info">32 cm • Base Blanche</span>
+        </div>
+        <div class="card-content">
+          <div class="card-top">
+            <h3>Quattro Formaggi Cremosa</h3>
+            <span class="price">27 DT</span>
+          </div>
+          <p>Base blanche crémeuse, mozzarella fior di latte, gorgonzola cremoso DOP, ricotta fraîche, taleggio coulant.</p>
+          <div class="card-bottom">
+            <span>🧀 Fromages Affinés DOP</span>
+            <button class="btn-plus">+</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4 -->
+      <article class="card">
+        <div class="card-image">
+          <img src="../images/photo-1628840042765-356cda07504e.jpg" alt="Diavola">
+          <span class="tag tag-red">PIQUANT</span>
+          <span class="card-info">33 cm • Spianata</span>
+        </div>
+        <div class="card-content">
+          <div class="card-top">
+            <h3>Diavola Napoletana</h3>
+            <span class="price">26 DT</span>
+          </div>
+          <p>Sauce tomate San Marzano, spianata calabrese pimentée, fior di latte, origan sauvage, huile pimentée maison.</p>
+          <div class="card-bottom">
+            <span>🌶️ Piment de Calabre</span>
+            <button class="btn-plus">+</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 5 -->
+      <article class="card">
+        <div class="card-image">
+          <img src="../images/photo-1593560708920-61dd98c46a4e.jpg" alt="Tartufo">
+          <span class="tag tag-white">SIGNATURE</span>
+          <span class="card-info">33 cm • Tartufata</span>
+        </div>
+        <div class="card-content">
+          <div class="card-top">
+            <h3>Tartufo & Funghi</h3>
+            <span class="price">34 DT</span>
+          </div>
+          <p>Crème de truffe d'Ombrie, fior di latte, champignons shiitake et de Paris rôtis, roquette fraîche, parmesan Reggiano.</p>
+          <div class="card-bottom">
+            <span>🍄 Truffe Noire d'Ombrie</span>
+            <button class="btn-plus">+</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 6 -->
+      <article class="card">
+        <div class="card-image">
+          <img src="../images/photo-1604382354936-07c5d9983bd3.jpg" alt="Burrata">
+          <span class="card-info">33 cm • Burrata 125g</span>
+        </div>
+        <div class="card-content">
+          <div class="card-top">
+            <h3>Burrata e Pesto Genovese</h3>
+            <span class="price">29 DT</span>
+          </div>
+          <p>Sauce tomate San Marzano, cœur crémeux de burrata des Pouilles de 125g, pesto génois frais, tomates confites.</p>
+          <div class="card-bottom">
+            <span>🥗 Burrata Pugliese Fraîche</span>
+            <button class="btn-plus">+</button>
+          </div>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- SAVOIR-FAIRE -->
+    <section class="savoir">
+      <div class="savoir-left">
+        <span class="savoir-icon">🌿</span>
+        <div>
+          <h3>Le Savoir-Faire Napolitain</h3>
+          <p>Toutes nos pâtes bénéficient d'une hydratation à 70% et reposent 48h au minimum pour garantir une digestibilité absolue et une texture aérée.</p>
+        </div>
+      </div>
+      <div class="savoir-right">
+        <p>CONSEIL SOMMELIER<br><b>Chianti Classico DOCG</b></p>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+      <span class="badge">EXPÉRIENCE AUTHENTIQUE</span>
+      <h2>Vous souhaitez déguster nos spécialités sur place ?</h2>
+      <p>Venez savourer l'arôme du bois de hêtre et la convivialité de notre trattoria. Réservez votre table pour le déjeuner ou le dîner.</p>
+      <div class="cta-buttons">
+        <button class="btn">Réserver une table</button>
+        <button class="btn-white">📞 +216 71 890 123</button>
+      </div>
+      <p class="cta-small">● Confirmation immédiate  ● Sans frais d'annulation</p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-col">
+        <h3>La Piazza 🇮🇹</h3>
+        <p>L'artisanat de la véritable pizza napolitaine cuite au feu de bois. Une cuisine d'émotion, des ingrédients d'origine certifiée et la chaleur de l'hospitalité italienne.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Liens Rapides</h3>
+        <p>› Accueil<br>› Notre Menu<br>› Réservation<br>› Contact</p>
+      </div>
+      <div class="footer-col">
+        <h3>Horaires d'Ouverture</h3>
+        <p>🕒 Lundi - Dimanche<br>Déjeuner: 12h00 - 15h00<br>Dîner: 19h00 - 23h30<br>🔥 FOUR À BOIS ALLUMÉ NON-STOP</p>
+      </div>
+      <div class="footer-col">
+        <h3>Contact & Adresse</h3>
+        <p>📍 Avenue Habib Bourguiba, Tunis 1000, Tunisie<br>📞 +216 71 890 123<br>✉️ contact@lapiazza.tn</p>
+      </div>
+    </footer>
+
+    <!-- Derniére barre -->
+    <div class="bottom-bar">
+      <span>© 2026 La Piazza. Tous droits réservés. Pizzeria & Ristorante Italiano.</span>
+      <span>CUCINA NAPOLETANA AUTENTICA • FORNO A LEGNA</span>
+    </div>
+
+  </div>
+  <script src="../js/menu.js"></script>
+</body>
+</html>

@@ -38,8 +38,8 @@ a {
   margin: 0 auto;
 }
 -------------------------------------HEADER-----------------------------------------------------------------------------------------------------------------------------
---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-.site-header {
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  .site-header {
   height: 80px;
   position: fixed;
   z-index: 50;
@@ -496,18 +496,7 @@ a {
   height: 12px;
   background: #2e6b34;
 }
-<!--Sélectionne
-  un
-  élément
-  selon
-  sa
-  position
-  parmi
-  ses
-  frères.
-  --
-  > .italy-flag
-  i:nth-child(2) {
+.italy-flag i:nth-child(2) {
   background: white;
 }
 .italy-flag i:nth-child(3) {
@@ -759,20 +748,19 @@ a {
     display: block;
     margin: 4px 0;
   }
-  
-.menu-toggle {
-    display: inline-block;
+
+  .menu-toggle {
     float: right;
     margin: 17px 0 0 12px;
     border: 0;
     background: transparent;
     color: var(--brown);
-}
+  }
 
-.header-actions {
+  .header-actions {
     float: right;
     margin-top: 14px;
-}
+  }
   .reserve-small {
     padding: 9px 11px;
     font-size: 9px;

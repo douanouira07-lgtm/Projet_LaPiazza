@@ -77,7 +77,7 @@ if (boutonReserver) {
     let nb = prompt("Combien de personnes ? Ex : 2, 4...");
 
     if (nom && nb) {
-      alert("Merci " + nom + " ! ❤️\nTable réservée pour " + nb + " personnes.\nNistannouk fi La Piazza !");
+      alert("Merci " + nom + " ! ❤️\nTable réservée pour " + nb + " personnes.\nNous vous attendons à La Piazza!");
       boutonReserver.textContent = "Table Réservée ✓";
       boutonReserver.style.background = "#27ae60";
     }

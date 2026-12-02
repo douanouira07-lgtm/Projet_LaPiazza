@@ -742,33 +742,7 @@ a {
     display: block;
     margin: 4px 0;
   }
-  
-.header-inner {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-}
-
-.brand {
-    margin-right: auto;
-}
-
-.menu-toggle {
-    display: block;
-    order: 2;
-    border: 0;
-    background: transparent;
-    color: var(--brown);
-    font-size: 22px;
-}
-
-.header-actions {
-    order: 3;
-    display: flex;
-    align-items: center;
-    gap: 7px;
-}
-
+ 
   .phone-link,
   .user-icon {
     display: none;

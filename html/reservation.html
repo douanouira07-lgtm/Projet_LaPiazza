@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Piazza - Réservez votre table</title>
+    
+    <!--<link rel="stylesheet" href="../css/cssReservation/style.css">-->
+   <!--<link rel="stylesheet" href="../css/cssReservation/flexbox.css">-->
+   <link rel="stylesheet" href="../css/cssReservation/grid.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-inner">
+            <div class="logo-group">
+                <span class="logo-badge">📍 LA PIAZZA</span>
+                <div class="logo-text">
+                    <strong>La Piazza</strong>
+                    <small>PIZZERIA & RISTORANTE</small>
+                </div>
+            </div>
+
+            <nav class="nav-links">
+                <a href="#">#</a>
+                <a href="#">#</a>
+                <a href="#" class="active">#</a>
+                <a href="#">#</a>
+            </nav>
+
+            <div class="nav-actions">
+                <span class="phone-pill">📞 +216 71 890 123</span>
+                <button class="btn-reserve">🍴 Réserver</button>
+                <span class="user-icon">👤</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Title -->
+    <section class="hero-header">
+        <div class="container">
+            <span class="badge-pill">🍴 TAVOLO & ESPERIENZA</span>
+            <h1>Réservez votre table</h1>
+            <p class="subtitle">Que ce soit pour un dîner romantique, un repas de famille ou entre amis, nous vous accueillons avec la chaleur et la passion de l'Italie.</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container main-layout">
+        <!-- Left Column: Reservation Form -->
+        <section class="form-card">
+            <div class="form-header">
+                <div class="form-title-group">
+                    <span class="eyebrow">RÉSERVATION EN DIRECT</span>
+                    <h2>Détails de votre visite</h2>
+                </div>
+                <span class="calendar-badge">📅</span>
+            </div>
+
+            <form id="reservationForm" >
+                <div class="form-group full-width">
+                    <label for="fullName">Nom complet *</label>
+                    <input type="text" id="fullName" placeholder="👤 Ex: Mario Rossi" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email">Adresse email *</label>
+                        <input type="email" id="email" placeholder="✉️ votre.email@exemple.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Numéro de téléphone *</label>
+                        <input type="tel" id="phone" placeholder="📞 +216 98 123 456" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="date">Date de réservation *</label>
+                        <input type="date" id="date" value="2026-11-17" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="time">Heure de réservation *</label>
+                        <select id="time" required>
+                            <option value="">🕒 Choisir une heure</option>
+                            <option value="12:30">12:30 (Midi)</option>
+                            <option value="13:30">13:30 (Midi)</option>
+                            <option value="19:30">19:30 (Soir)</option>
+                            <option value="20:30">20:30 (Soir)</option>
+                            <option value="21:30">21:30 (Soir)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="guests">Nombre de personnes *</label>
+                    <select id="guests" required>
+                        <option value="">👥 Sélectionnez le nombre de convives</option>
+                        <option value="1">1 personne</option>
+                        <option value="2">2 personnes</option>
+                        <option value="4">4 personnes</option>
+                        <option value="6">6 personnes</option>
+                        <option value="8">8 personnes</option>
+                    </select>
+                </div>
+
+                <div class="form-group full-width">
+                    <div class="label-flex">
+                        <label for="notes">Demandes spéciales <small>(Optionnel)</small></label>
+                        <span class="hint-text">Intolérances, célébrations...</span>
+                    </div>
+                    <textarea id="notes" rows="3" placeholder="Allergies, table en terrasse, chaise bébé, occasion spéciale..."></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit">🍴 CONFIRMER LA RÉSERVATION</button>
+                <p class="form-footer-note">🛡️ Confirmation instantanée par SMS et Email • Annulation sans frais jusqu'à 2 heures à l'avance.</p>
+            </form>
+        </section>
+
+        <!-- Right Column: Info Sidebar -->
+        <aside class="sidebar">
+            <!-- Image Card -->
+            <div class="promo-card">
+                <img src="../images/image de pizza.jpg" alt="Pizza Napolitaine">
+                <span class="promo-tag">🔥 AMBIANCE CHALEUREUSE & AUTHENTIQUE</span>
+                <div class="promo-overlay">
+                    <p>« Incredibilmente buona, sfornata ogni giorno dal nostro maestro pizzaiolo. »</p>
+                </div>
+            </div>
+
+            <!-- Hours Card -->
+            <div class="info-card">
+                <h3>🕒 Informations & Accueil</h3>
+                
+                <div class="service-box">
+                    <span class="service-icon sun">☀️</span>
+                    <div>
+                        <strong>Service du midi</strong>
+                        <p class="hours">12h00 à 15h00</p>
+                        <small>Pause déjeuner & détente</small>
+                    </div>
+                </div>
+
+                <div class="service-box">
+                    <span class="service-icon wine">🍷</span>
+                    <div>
+                        <strong>Service du soir</strong>
+                        <p class="hours">19h00 à 23h30</p>
+                        <small>Lumière tamisée & four allumé</small>
+                    </div>
+                </div>
+
+                <div class="group-notice">
+                    <strong>👥 Grand groupe ?</strong>
+                    <p>Pour les événements de plus de 10 personnes, contactez-nous directement par téléphone pour privatiser un espace ou composer un menu sur-mesure.</p>
+                    <a href="tel:+21671890123" class="group-phone">📞 +216 71 890 123</a>
+                </div>
+
+                <p class="oven-note">🔥 Cuisson au feu de bois certifié à 485°C dans la pure tradition napolitaine.</p>
+            </div>
+        </aside>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h4 class="footer-logo">La Piazza <span>🍕</span></h4>
+                <p>L'artisanat de la véritable pizza napolitaine cuite au feu de bois. Une cuisine d'émotion, des ingrédients d'origine certifiée et la chaleur de l'hospitalité italienne.</p>
+                <div class="socials">
+                    <span>🌐</span> <span>📸</span> <span>⭐</span>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h5>Liens Rapides</h5>
+                <ul>
+                    <li><a href="#">› Accueil</a></li>
+                    <li><a href="#">› Notre Menu</a></li>
+                    <li><a href="#">› Réservation</a></li>
+                    <li><a href="#">› Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h5>Horaires d'Ouverture</h5>
+                <p>🕒 <strong>Lundi - Dimanche</strong></p>
+                <p>Déjeuner : 12h00 - 15h00</p>
+                <p>Dîner : 19h00 - 23h30</p>
+                <span class="open-badge">🔥 FOUR À BOIS ALLUMÉ NON-STOP</span>
+            </div>
+
+            <div class="footer-col">
+                <h5>Contact & Adresse</h5>
+                <p>📍 Avenue Habib Bourguiba, Tunis 1000, Tunisie</p>
+                <p>📞 +216 71 890 123</p>
+                <p>✉️ contact@lapiazza.tn</p>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <span>© 2025 La Piazza. Tous droits réservés. Pizzeria & Ristorante Italiano.</span>
+            <span>CUCINA NAPOLETANA AUTENTICA • FORNO A LEGNA</span>
+        </div>
+    </footer>
+
+
+</body>
+</html>

@@ -1,0 +1,213 @@
+<!--HTML permet de créer la structure de la page web-->
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>La Piazza | Contactez-nous</title>
+    <link rel="stylesheet" href="../css/cssContact/style.css" />
+    <link rel="stylesheet" href="../css/cssContact/flexbox.css" />
+    <link rel="stylesheet" href="../css/cssContact/grid.css" />
+  </head>
+  <body class="mode-grid">
+    <!-- En-tête : header-->
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="logo" href="#accueil"><span>●</span> 🍕LA PIAZZA</a>
+
+        <nav class="main-nav">
+          <a href="#accueil">ACCUEIL</a>
+          <a href="#menu">NOTRE MENU</a>
+          <a href="#reservation">RÉSERVATION</a>
+          <a href="#contact">CONTACT</a>
+        </nav>
+
+        <a class="phone-button" href="tel:+21671890123">☎ +216 71 890 123</a>
+      </div>
+    </header>
+
+    <!--le contenu principal de la page(main)-->
+    <main class="page-container" id="accueil">
+      <div class="page-heading">
+        <p class="eyebrow">— TRATTORIA & PIZZERIA NAPOLITANA</p>
+        <h1>Contactez-nous</h1>
+        <p class="intro-text">
+          Une question, une réservation ou un événement particulier ? Notre
+          équipe est à votre écoute avec le sourire.
+        </p>
+      </div>
+
+      <div class="content-layout">
+        <!-- Colonne gauche -->
+        <div class="left-column">
+          <section class="panel contact-details">
+            <p class="eyebrow">SERVICE & RENSEIGNEMENTS</p>
+            <h2>Coordonnées & Téléphone</h2>
+
+            <div class="phone-cards">
+              <div class="soft-card">
+                <p class="small-title">LIGNE FIXE DIRECTE</p>
+                <strong>+216 71 890 123</strong>
+                <span class="red-note">● Appel direct</span>
+              </div>
+              <div class="soft-card">
+                <p class="small-title">MOBILE & WHATSAPP</p>
+                <strong>+216 25 48 76 32</strong>
+                <span class="red-note">WhatsApp</span>
+              </div>
+            </div>
+
+            <div class="soft-card email-card">
+              <p class="small-title">✉ Courriel officiel</p>
+              <strong>contact@lapiazza.tn</strong>
+              <a href="mailto:contact@lapiazza.tn">Écrire un email</a>
+            </div>
+          </section>
+
+          <section class="panel location-panel">
+            <p class="eyebrow">VENIR NOUS VOIR</p>
+            <h2>Adresse & Localisation</h2>
+            <p class="address-line">
+              📍 14 Av. Habib Bourguiba, 1001 Tunis, Tunisie
+            </p>
+            <div class="parking-note">
+              ▣ Accès & Stationnement : Parking réservé à la clientèle
+              disponible en face du restaurant.
+            </div>
+            <iframe
+              class="map-frame"
+              title="Carte - La Piazza à Tunis"
+              src="https://www.google.com/maps?q=14%20Av.%20Habib%20Bourguiba%2C%20Tunis%2C%20Tunisia&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            >
+            </iframe>
+          </section>
+
+          <section class="panel hours-panel">
+            <p class="eyebrow">HORAIRES</p>
+            <h2>Nos Horaires</h2>
+            <div class="soft-card hours-card">
+              <strong>▦ Lundi - Vendredi</strong>
+              <span>12h00 - 15h00</span>
+              <span>19h00 - 23h30</span>
+            </div>
+            <div class="soft-card hours-card">
+              <strong>Samedi & Dimanche</strong>
+              <span>12h00 - 23h45</span>
+              <span>Service continu le soir</span>
+            </div>
+          </section>
+
+          <section class="panel social-panel">
+            <p class="eyebrow">COMMUNAUTÉ & PASSION</p>
+            <h2>Suivez-nous sur les Réseaux</h2>
+            <div class="social-links">
+              <a href="https://instagram.com/lapiazza.tn"
+                ><strong>📷 Instagram</strong><span>@lapiazza.tn</span></a
+              >
+              <a href="https://facebook.com/lapiazza.tn"
+                ><strong>🌐 Facebook</strong><span>/lapiazza.tn</span></a
+              >
+              <a href="https://tripadvisor.com"
+                ><strong>⭐ TripAdvisor</strong><span>TripAdvisor</span></a
+              >
+            </div>
+          </section>
+        </div>
+
+        <!-- Colonne droite : formulaire -->
+        <section class="panel form-panel" id="contact">
+          <p class="eyebrow">FORMULAIRE DIRECT</p>
+          <h2>Envoyez-nous un message</h2>
+          <p class="form-description">
+            Remplissez les détails ci-dessous et nous prendrons contact avec
+            vous très rapidement.
+          </p>
+
+          <form id="contactForm">
+            <label for="name">Nom complet *</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Votre nom complet"
+              required
+            />
+
+            <label for="email">Adresse email *</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="nom@exemple.com"
+              required
+            />
+
+            <label for="subject">Sujet de votre demande *</label>
+            <select id="subject" name="subject" required>
+              <option value="">Sélectionnez un sujet</option>
+              <option value="reservation">Réservation</option>
+              <option value="information">Demande d'information</option>
+              <option value="event">Événement particulier</option>
+              <option value="other">Autre</option>
+            </select>
+
+            <label for="message">Message *</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              placeholder="Écrivez votre message ici..."
+              required
+            ></textarea>
+
+            <button type="submit">Envoyer le message &gt;</button>
+            <p id="formMessage" class="form-message" aria-live="polite"></p>
+          </form>
+        </section>
+      </div>
+    </main>
+    <!--fin le contenu principal de la page-->
+
+    <!-- Pied de page (footer)-->
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-about">
+          <h3>🍕La Piazza</h3>
+          <p>
+            L'essentiel de la véritable pizza napolitaine avec du feu de bois.
+            Une cuisine d'émotion, des ingrédients d'origine contrôlée.
+          </p>
+        </div>
+
+        <div>
+          <h3>Liens Rapides</h3>
+          <a href="#accueil">› Accueil</a>
+          <a href="#menu">› Notre Menu</a>
+          <a href="#reservation">› Réservation</a>
+          <a href="#contact">› Contact</a>
+        </div>
+
+        <div>
+          <h3>Horaires d'Ouverture</h3>
+          <p>Lundi - Dimanche</p>
+          <p>Déjeuner : 12h00 - 15h00</p>
+          <p>Dîner : 19h00 - 23h30</p>
+        </div>
+
+        <div>
+          <h3>Contact & Adresse</h3>
+          <p>📍 Avenue Habib Bourguiba, Tunis</p>
+          <p>☎ +216 71 890 123</p>
+          <p>✉ contact@lapiazza.tn</p>
+        </div>
+      </div>
+      <div class="copyright">
+        © 2025 La Piazza🍕. Tous droits réservés. Pizzeria & Ristorante Italiano.
+      </div>
+    </footer>
+
+    <script src="../js/javascript.js"></script>
+  </body>
+</html>
